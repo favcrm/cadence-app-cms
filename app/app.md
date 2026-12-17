@@ -1,14 +1,14 @@
 ---
 app: cms
 title: CMS & Blog
-version: '0.1.0'
+version: '0.1.1'
 summary: Manage blog posts, structured pages, structured content blocks, categories, and custom post types & field schemas — Powered by FavCRM.
 needs:
   connections: []
   requires:
     contracts: {app-screens: [1], screen-records: [1], screen-startup: [1]}
 listing:
-  tagline: Publish blog posts, compose structured blocks, and model custom content types — Powered by FavCRM
+  tagline: Publish blog posts, compose blocks, and model custom types — FavCRM
   category: marketing
   tags: [cms, blog, content-blocks, seo, favcrm]
   icon: assets/cms.svg
@@ -17,15 +17,18 @@ listing:
   about: CMS & Blog brings your editorial workspace, structured block composer, taxonomy manager, and custom content model schema into Cadence — Powered by FavCRM. Connected over public OAuth 2.1 MCP (`blog:read` / `blog:write`), it lists and filters blog posts, pages, and custom content entries, inspects and reorders typed content blocks (`paragraph`, `heading`, `faq`, `callout`, `cta`, `image`, and more), organizes post categories, and defines custom post types with structured `meta` fields validated against the company schema.
   can:
     - Filter blog posts, pages, and custom post types by status, visibility, and search query
-    - Create and update structured posts with content blocks, SEO metadata, categories, and custom meta fields
+    - Create and update posts with structured blocks, SEO metadata, categories, and custom fields
     - Append, edit, reorder, and remove individual content blocks without overwriting full documents
     - Organize post categories and define custom post types with strongly typed field schemas
   screenshots:
     - file: assets/screenshot-posts.svg
-      caption: Editorial posts console with block outline inspector, SEO metadata, and status filters
+      caption: Editorial posts console with block outline and SEO metadata
     - file: assets/screenshot-types.svg
       caption: Custom content types and structured field schema builder
   changes:
+    - version: '0.1.1'
+      notes:
+        - Trimmed manifest tagline, capability item, and screenshot caption for Admin Catalogue
     - version: '0.1.0'
       notes:
         - Initial Powered by FavCRM release with Posts & Pages, Categories, and Post Types views
