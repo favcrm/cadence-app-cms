@@ -1,0 +1,54 @@
+{
+  "contract": "app-chat/v1",
+  "app": "cms",
+  "contexts": [
+    {
+      "id": "posts",
+      "label": "Posts & Pages",
+      "prompts": [
+        "Audit recent draft and published posts for missing SEO titles, meta descriptions, or empty excerpts",
+        "Draft a new structured blog post outline using paragraph, heading, callout, and FAQ content blocks"
+      ],
+      "record": {
+        "label": "Post",
+        "prompts": [
+          "Review this post's content blocks, excerpt, and SEO metadata and suggest high-clarity improvements",
+          "Propose a clean block reordering or FAQ section to append without rewriting existing blocks"
+        ]
+      }
+    },
+    {
+      "id": "categories",
+      "label": "Categories",
+      "prompts": [
+        "Review current CMS categories and recommend a clear flat or namespaced taxonomy structure",
+        "Draft category descriptions that help editors pick the right bucket for each article"
+      ],
+      "record": {
+        "label": "Category",
+        "prompts": [
+          "Review this category's slug, sort order, and editorial description for consistency",
+          "Suggest 3 blog post topics that fit squarely inside this category"
+        ]
+      }
+    },
+    {
+      "id": "types",
+      "label": "Post Types",
+      "prompts": [
+        "List built-in and custom post types and explain which fields belong in structured meta vs excerpt",
+        "Design a custom post type field schema (text, select, image, repeater) for a new content collection"
+      ],
+      "record": {
+        "label": "Post Type",
+        "prompts": [
+          "Inspect this post type's capabilities and field schema and flag any missing validation fields",
+          "Show an example JSON meta payload matching this post type's custom fields"
+        ]
+      }
+    }
+  ],
+  "presentation": {
+    "showContext": true
+  }
+}

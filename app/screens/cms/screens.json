@@ -1,0 +1,162 @@
+{
+  "contract": "app-screens/v2",
+  "app": "cms",
+  "entry": "client.js",
+  "startup": [
+    "runtime.js",
+    "client.js"
+  ],
+  "assets": [
+    {
+      "name": "runtime.js",
+      "media_type": "text/javascript",
+      "size": 191021,
+      "sha256": "sha256:ad60cdbee3d260c9d66bca30d98c31bc869ccd943a650843d014da46942088be"
+    },
+    {
+      "name": "client.js",
+      "media_type": "text/javascript",
+      "size": 145817,
+      "sha256": "sha256:a1f9588d44f5d789c14fcbbe2863b875de594c59dd0c71fc109bbd93f06c1726"
+    },
+    {
+      "name": "cms.css",
+      "media_type": "text/css",
+      "size": 27973,
+      "sha256": "sha256:9fa27cf1045a2fd2142caf6b3c14a4954c4f230be57053ee2aa95b6885642c53"
+    }
+  ],
+  "provenance": {
+    "source_digest": "sha256:b3488845da0a7ae4663e2601066678945011e25dc62dbb314e59580421a7a599",
+    "sdk_digest": "sha256:fd65c974511e63b3996e9fa7e438fb4e39df5f508d11636116ef150fcc123e35",
+    "toolchain_digest": "sha256:e21cfc8222db408abe6ba5a482520639d9cf4b96481c19aff4b4246af8a65e42"
+  },
+  "host_contract": "screen-records.v1",
+  "may": [
+    "records.call"
+  ],
+  "tools": {},
+  "operations": [
+    "mcp.connections.list",
+    "mcp.connect",
+    "mcp.call",
+    "mcp.write",
+    "screen.route.patch"
+  ],
+  "navigation": {
+    "section_query": "cms",
+    "default_section": "posts",
+    "sections": [
+      {
+        "id": "posts",
+        "label": "Posts & Pages",
+        "i18n": {
+          "zh-TW": {
+            "label": "文章與頁面"
+          }
+        }
+      },
+      {
+        "id": "categories",
+        "label": "Categories",
+        "i18n": {
+          "zh-TW": {
+            "label": "文章分類"
+          }
+        }
+      },
+      {
+        "id": "types",
+        "label": "Post Types",
+        "i18n": {
+          "zh-TW": {
+            "label": "內容模型"
+          }
+        }
+      }
+    ]
+  },
+  "views": [
+    {
+      "id": "posts",
+      "label": {
+        "en": "Posts & Pages overview",
+        "zh-TW": "文章與頁面總覽"
+      },
+      "section": "posts",
+      "params": {
+        "id": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "id": "post",
+      "label": {
+        "en": "Post by id",
+        "zh-TW": "指定文章"
+      },
+      "section": "posts",
+      "params": {
+        "id": {
+          "type": "string",
+          "required": true
+        }
+      }
+    },
+    {
+      "id": "categories",
+      "label": {
+        "en": "Categories directory",
+        "zh-TW": "分類列表"
+      },
+      "section": "categories",
+      "params": {
+        "id": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "id": "category",
+      "label": {
+        "en": "Category by id",
+        "zh-TW": "指定分類"
+      },
+      "section": "categories",
+      "params": {
+        "id": {
+          "type": "string",
+          "required": true
+        }
+      }
+    },
+    {
+      "id": "types",
+      "label": {
+        "en": "Post types & fields",
+        "zh-TW": "內容類型與欄位"
+      },
+      "section": "types",
+      "params": {
+        "id": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "id": "type",
+      "label": {
+        "en": "Post type by id",
+        "zh-TW": "指定內容類型"
+      },
+      "section": "types",
+      "params": {
+        "id": {
+          "type": "string",
+          "required": true
+        }
+      }
+    }
+  ]
+}

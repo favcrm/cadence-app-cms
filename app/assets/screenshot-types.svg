@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#0F1117"/>
+  <rect x="24" y="24" width="1152" height="702" rx="18" fill="#161922" stroke="#282E3D"/>
+  <rect x="24" y="24" width="210" height="702" rx="18" fill="#12151D"/>
+  <text x="52" y="72" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="700">CMS &amp; Blog</text>
+  <text x="56" y="126" fill="#94A3B8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">Posts &amp; Pages</text>
+  <text x="56" y="168" fill="#94A3B8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">Categories</text>
+  <rect x="40" y="186" width="178" height="38" rx="10" fill="#1E293B"/>
+  <text x="56" y="210" fill="#38BDF8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Post Types</text>
+
+  <text x="272" y="74" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24" font-weight="700">Custom Post Types &amp; Field Schemas</text>
+  <rect x="960" y="48" width="184" height="36" rx="8" fill="#0284C7"/>
+  <text x="992" y="71" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">New Post Type</text>
+
+  <rect x="272" y="114" width="440" height="576" rx="12" fill="#1C202B" stroke="#2A3142"/>
+  <text x="294" y="150" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">Registered Content Types</text>
+  <text x="294" y="196" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">blog_post (Built-in)</text>
+  <text x="294" y="218" fill="#94A3B8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Categories · Featured Image · Excerpt · Blocks</text>
+  <line x1="292" y1="238" x2="692" y2="238" stroke="#282E3D"/>
+
+  <text x="294" y="274" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">page (Built-in)</text>
+  <text x="294" y="296" fill="#94A3B8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Nesting · Excerpt · Blocks</text>
+  <line x1="292" y1="316" x2="692" y2="316" stroke="#282E3D"/>
+
+  <text x="294" y="352" fill="#38BDF8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">case_study (Custom)</text>
+  <text x="294" y="374" fill="#94A3B8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">3 custom meta fields · Categories · Blocks</text>
+
+  <rect x="732" y="114" width="412" height="576" rx="12" fill="#1C202B" stroke="#2A3142"/>
+  <text x="754" y="150" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">Field Schema · case_study</text>
+  <rect x="754" y="176" width="368" height="62" rx="8" fill="#1E293B" stroke="#334155"/>
+  <text x="772" y="202" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">client_industry (select · required)</text>
+  <text x="772" y="222" fill="#94A3B8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Meta key verified automatically on create/update</text>
+
+  <rect x="754" y="252" width="368" height="62" rx="8" fill="#1E293B" stroke="#334155"/>
+  <text x="772" y="278" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">roi_uplift_pct (number)</text>
+  <text x="772" y="298" fill="#94A3B8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Typed numeric meta property</text>
+
+  <rect x="754" y="328" width="368" height="62" rx="8" fill="#1E293B" stroke="#334155"/>
+  <text x="772" y="354" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">key_outcomes (repeater)</text>
+  <text x="772" y="374" fill="#94A3B8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Repeatable structured child rows in meta</text>
+</svg>
